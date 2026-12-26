@@ -10,7 +10,9 @@
     "test:debug": "playwright test --debug",
     "report": "playwright show-report",
     "typecheck": "tsc --noEmit",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "keywords": [],
   "author": "",
@@ -22,6 +24,7 @@
     "@types/node": "^25.9.0",
     "eslint": "^10.17.0",
     "eslint-plugin-playwright": "^2.12.3",
+    "prettier": "3.10.3",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.77.0"
   }
