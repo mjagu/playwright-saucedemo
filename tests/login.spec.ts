@@ -1,4 +1,4 @@
-import { test, expect } from '../fixtures';
+import { test } from '../fixtures';
 import { credentials } from '../test-data/credentials';
 
 test('standard user can log in successfully', async ({ loginPage }) => {
